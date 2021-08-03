@@ -1,0 +1,1 @@
+I work on this project in my free time, so any support is highly appreciated. I'm still working on adding donation links, but until then contact me directly (by email, Discord, or any other method available) if you feel like supporting my work.
